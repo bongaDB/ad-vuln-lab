@@ -1,0 +1,8 @@
+# Vagrant
+.vagrant/
+*.log
+*.box
+
+# VM artifacts
+*.vdi
+*.vmdk
